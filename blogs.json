@@ -6054,6 +6054,14 @@
             "x_url": "https://x.com/sketch"
           },
           {
+            "title": "Specita Blog",
+            "author": "Specita",
+            "site_url": "https://specita.com/blog",
+            "feed_url": "https://specita.com/blog/rss.xml",
+            "x_url": "https://x.com/getspecita",
+            "linkedin_url": "https://www.linkedin.com/company/specita/"
+          },
+          {
             "title": "Spokestack, Voice for iOS Blog",
             "author": "Spokestack Team",
             "site_url": "https://www.spokestack.io/blog/tag/ios/",
