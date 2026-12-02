@@ -780,6 +780,15 @@
             "x_url": "https://x.com/danielpunkass"
           },
           {
+            "title": "Blake Crosley's Blog",
+            "author": "Blake Crosley",
+            "site_url": "https://blakecrosley.com/writing/series/apple-ecosystem",
+            "feed_url": "https://blakecrosley.com/writing/series/apple-ecosystem/feed.xml",
+            "x_url": "https://x.com/blakec",
+            "github_url": "https://github.com/blakecrosley",
+            "linkedin_url": "https://www.linkedin.com/in/blakecrosley"
+          },
+          {
             "title": "Boyucheng Zhang's Blog",
             "author": "Boyucheng Zhang",
             "site_url": "https://boyucheng.me/blog",
