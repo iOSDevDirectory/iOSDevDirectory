@@ -5943,7 +5943,8 @@
           {
             "title": "RapidLabs",
             "author": "RapidLabs",
-            "site_url": "https://rapidlabs.dev/articles/"
+            "site_url": "https://rapidlabs.dev/articles/",
+            "feed_url": "https://rapidlabs.dev/rss.xml"
           },
           {
             "title": "Requestly Blog",
