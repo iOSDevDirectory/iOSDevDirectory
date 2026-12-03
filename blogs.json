@@ -2747,6 +2747,12 @@
             "x_url": "https://x.com/adrianross"
           },
           {
+            "title": "Mac App Index",
+            "author": "Mac App Index",
+            "site_url": "https://macappindex.com/blog",
+            "feed_url": "https://macappindex.com/rss/posts.xml"
+          },
+          {
             "title": "Machine Think",
             "author": "Matthijs Hollemans",
             "site_url": "https://machinethink.net/blog/",
