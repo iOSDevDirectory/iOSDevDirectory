@@ -5955,6 +5955,12 @@
             "feed_url": "https://quickbirdstudios.com/blog/feed/"
           },
           {
+            "title": "RapidLabs",
+            "author": "RapidLabs",
+            "site_url": "https://rapidlabs.dev/articles/",
+            "feed_url": "https://rapidlabs.dev/rss.xml"
+          },
+          {
             "title": "Requestly Blog",
             "author": "Requestly Team",
             "site_url": "https://requestly.com/blog/category/mobile-development/",
