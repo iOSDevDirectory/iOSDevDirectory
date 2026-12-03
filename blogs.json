@@ -4562,6 +4562,14 @@
             "x_url": "https://x.com/swiftyfinch"
           },
           {
+            "title": "Swifty Friday",
+            "author": "Karol Piątek",
+            "site_url": "https://swiftyfriday.com/",
+            "feed_url": "https://swiftyfriday.com/rss.xml",
+            "github_url": "https://github.com/karolpiateknet",
+            "linkedin_url": "https://www.linkedin.com/in/karolpiatek/"
+          },
+          {
             "title": "SwiftyPlace",
             "author": "Karin Prater",
             "site_url": "https://www.swiftyplace.com/",
