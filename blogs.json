@@ -24,13 +24,13 @@
             "title": "Developer News",
             "author": "Apple",
             "site_url": "https://developer.apple.com/news/",
-            "feed_url": "https://developer.apple.com/news/rss/news.rss"
+            "feed_url": "https://developer.apple.com/news/rss/"
           },
           {
             "title": "Developer Releases",
             "author": "Apple",
             "site_url": "https://developer.apple.com/news/releases/",
-            "feed_url": "https://developer.apple.com/news/releases/rss/releases.rss"
+            "feed_url": "https://developer.apple.com/news/releases/rss/"
           },
           {
             "title": "Developer Site Updates",
@@ -4657,7 +4657,7 @@
           {
             "title": "Think & Build",
             "author": "Yari D’areglia",
-            "site_url": "https://solounhobby.it/",
+            "site_url": "https://www.solounhobby.it/",
             "feed_url": "http://feeds.feedburner.com/ThinkAndBuild",
             "x_url": "https://x.com/bitwaker"
           },
@@ -5820,7 +5820,7 @@
           {
             "title": "Kaleidoscope Blog",
             "author": "Kaleidoscope Team",
-            "site_url": "https://blog.kaleidoscope.app/",
+            "site_url": "https://kaleidoscope.app/blog",
             "feed_url": "https://blog.kaleidoscope.app/feed/",
             "x_url": "https://x.com/kaleidoscopeapp"
           },
