@@ -122,6 +122,15 @@
             "x_url": "https://x.com/dadederk"
           },
           {
+            "title": "ACGAO",
+            "author": "ACGAO",
+            "site_url": "https://acgao.com/tag/blog/",
+            "feed_url": "https://acgao.com/tag/blog/rss/",
+            "bluesky_url": "https://bsky.app/profile/acgao.bsky.social",
+            "x_url": "https://x.com/acgao_tech",
+            "github_url": "https://github.com/acgao-tech"
+          },
+          {
             "title": "ackermann.io",
             "author": "Ryan Ackermann",
             "site_url": "https://ackermann.io",
