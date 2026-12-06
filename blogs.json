@@ -5681,6 +5681,12 @@
             "x_url": "https://x.com/detailsproapp"
           },
           {
+            "title": "Doubles Guides",
+            "author": "Doubles",
+            "site_url": "https://doubles.dev/guides",
+            "feed_url": "https://doubles.dev/guides/feed.xml"
+          },
+          {
             "title": "Edilec Product Engineering",
             "author": "Edilec Research",
             "site_url": "https://edilec.com/blog/topics/product-engineering/"
