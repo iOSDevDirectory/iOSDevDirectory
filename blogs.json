@@ -5359,6 +5359,12 @@
             "x_url": "https://x.com/appfigures"
           },
           {
+            "title": "Appsium Guides and Reports",
+            "author": "Appsium",
+            "site_url": "https://appsium.io/guides",
+            "feed_url": "https://appsium.io/feed.xml"
+          },
+          {
             "title": "AppTrack Ninja Blog",
             "author": "AppTrack Ninja",
             "site_url": "https://apptrack.ninja/blog",
