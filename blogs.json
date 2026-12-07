@@ -2222,6 +2222,13 @@
             "mastodon_url": "https://mastodon.social/@jacobvo"
           },
           {
+            "title": "Ivan Chernoknizhnikov's Blog",
+            "author": "Ivan Chernoknizhnikov",
+            "site_url": "https://treamz.me/blog",
+            "feed_url": "https://treamz.me/blog/feed.xml",
+            "github_url": "https://github.com/Treamz"
+          },
+          {
             "title": "Ivan Magda's Blog",
             "author": "Ivan Magda",
             "site_url": "https://ivanmagda.dev",
