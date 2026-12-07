@@ -2224,7 +2224,7 @@
           {
             "title": "Ivan Chernoknizhnikov's Blog",
             "author": "Ivan Chernoknizhnikov",
-            "site_url": "https://treamz.me/blog",
+            "site_url": "https://treamz.me/blog/",
             "feed_url": "https://treamz.me/blog/feed.xml",
             "github_url": "https://github.com/Treamz"
           },
@@ -4639,8 +4639,8 @@
           {
             "title": "Tech with Amaro",
             "author": "Victor da Cruz Amaro",
-            "site_url": "https://ikkarioncross.github.io/",
-            "feed_url": "https://ikkarioncross.github.io/feed.xml",
+            "site_url": "http://victoramaro.dev/",
+            "feed_url": "http://victoramaro.dev/feed.xml",
             "x_url": "https://x.com/VictorCruzAmaro",
             "github_url": "https://github.com/IkkarionCross",
             "linkedin_url": "https://www.linkedin.com/in/victor-amaro-cruz/"
@@ -4690,7 +4690,7 @@
           {
             "title": "Think & Build",
             "author": "Yari D’areglia",
-            "site_url": "https://www.solounhobby.it/",
+            "site_url": "https://tangrambeb.it/",
             "feed_url": "http://feeds.feedburner.com/ThinkAndBuild",
             "x_url": "https://x.com/bitwaker"
           },
