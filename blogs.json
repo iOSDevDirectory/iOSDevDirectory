@@ -5375,6 +5375,13 @@
             "x_url": "https://x.com/appfigures"
           },
           {
+            "title": "AppLaunchFlow Blog",
+            "author": "Yannick Westermann",
+            "site_url": "https://www.applaunchflow.com/blog",
+            "feed_url": "https://www.applaunchflow.com/blog/ios/rss.xml",
+            "x_url": "https://x.com/applaunchflow"
+          },
+          {
             "title": "Appsium Guides and Reports",
             "author": "Appsium",
             "site_url": "https://appsium.io/guides",
