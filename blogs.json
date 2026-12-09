@@ -2932,6 +2932,12 @@
             "x_url": "https://x.com/ski081"
           },
           {
+            "title": "Martin Blistan's Blog",
+            "author": "Martin Blistan",
+            "site_url": "https://blishtan.com/",
+            "feed_url": "https://blishtan.com/posts/index.xml"
+          },
+          {
             "title": "Martin Grider's Blog",
             "author": "Martin Grider",
             "site_url": "http://chesstris.com/category/apple/",
