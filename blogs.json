@@ -5413,6 +5413,12 @@
             "github_url": "https://github.com/ASOScan"
           },
           {
+            "title": "AttriKit Blog",
+            "author": "Clashware Sarl",
+            "site_url": "https://attrikit.io/en/blog",
+            "feed_url": "https://attrikit.io/en/blog/rss.xml"
+          },
+          {
             "title": "Curtis Herbert’s Blog",
             "author": "Curtis Herbert",
             "site_url": "https://blog.curtisherbert.com/",
