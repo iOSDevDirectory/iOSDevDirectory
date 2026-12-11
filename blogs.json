@@ -35,8 +35,8 @@
           {
             "title": "Developer Site Updates",
             "author": "Apple",
-            "site_url": "https://developer.apple.com/news/site-updates/",
-            "feed_url": "https://developer.apple.com/news/site-updates/rss/site-updates.rss"
+            "site_url": "https://developer.apple.com/news/",
+            "feed_url": "https://developer.apple.com/news/"
           },
           {
             "title": "Official Swift Blog",
@@ -134,7 +134,7 @@
             "title": "ackermann.io",
             "author": "Ryan Ackermann",
             "site_url": "https://ackermann.io",
-            "feed_url": "https://ackermann.io/feed",
+            "feed_url": "https://ackermann.io/feed.xml",
             "x_url": "https://x.com/naturaln0va"
           },
           {
@@ -4696,7 +4696,7 @@
           {
             "title": "Think & Build",
             "author": "Yari D’areglia",
-            "site_url": "https://tangrambeb.it/",
+            "site_url": "https://www.tangrambeb.it/",
             "feed_url": "http://feeds.feedburner.com/ThinkAndBuild",
             "x_url": "https://x.com/bitwaker"
           },
@@ -4718,7 +4718,7 @@
             "title": "Thomas Hanning's Blog",
             "author": "Thomas Hanning",
             "site_url": "https://www.thomashanning.com",
-            "feed_url": "https://www.thomashanning.com/rss/",
+            "feed_url": "https://www.thomashanning.com/rss.xml",
             "mastodon_url": "https://mastodon.world/@thomashanning",
             "x_url": "https://x.com/hanning_thomas"
           },
@@ -5508,7 +5508,7 @@
           {
             "title": "Zachary Shakked's Blog",
             "author": "Zachary Shakked",
-            "site_url": "https://blog.zach.so",
+            "site_url": "https://blog.zach.so/welcome",
             "feed_url": "https://blog.zach.so/feed"
           }
         ]
@@ -5905,8 +5905,8 @@
           {
             "title": "macbox Guides",
             "author": "Abhishek Ray",
-            "site_url": "https://macbox.build/guides/",
-            "feed_url": "https://macbox.build/guides/rss.xml",
+            "site_url": "https://macbox.ai/guides/",
+            "feed_url": "https://macbox.ai/guides/rss.xml",
             "github_url": "https://github.com/opslane"
           },
           {
