@@ -5367,6 +5367,12 @@
         "description": "All of the Apple platform business and marketing related blogs. Articles on pricing experiments, ASO, reviews, ratings, case studies etc.",
         "sites": [
           {
+            "title": "Appbooks Guides",
+            "author": "Oktaspot",
+            "site_url": "https://oktaspot.com/appbooks/guides/",
+            "feed_url": "https://oktaspot.com/appbooks/guides/rss.xml"
+          },
+          {
             "title": "AppDrift Blog",
             "author": "AppDrift",
             "site_url": "https://appdrift.co/blog",
