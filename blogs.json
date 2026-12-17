@@ -6034,6 +6034,12 @@
             "x_url": "https://x.com/penbookapp"
           },
           {
+            "title": "QUARE Blog",
+            "author": "QUARE",
+            "site_url": "https://getquare.com/blog/",
+            "feed_url": "https://getquare.com/blog/feed.xml"
+          },
+          {
             "title": "QuickBird Studios Blog",
             "author": "QuickBird Studios Team",
             "site_url": "https://quickbirdstudios.com/blog/",
