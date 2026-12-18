@@ -5945,6 +5945,12 @@
             "feed_url": "https://meapp.health/engineering/feed.xml"
           },
           {
+            "title": "MiniPort Cloud iOS Development Guides",
+            "author": "MiniPort Cloud",
+            "site_url": "https://miniportcloud.com/guides",
+            "feed_url": "https://miniportcloud.com/feeds/ios.xml"
+          },
+          {
             "title": "Monstarlab Engineering Blog",
             "author": "Monstarlab",
             "site_url": "https://engineering.monstar-lab.com/en/",
