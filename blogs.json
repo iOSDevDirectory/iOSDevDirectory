@@ -5545,6 +5545,14 @@
             "feed_url": "https://code.allaboutapps.at/categories/ios/index.xml"
           },
           {
+            "title": "Appelium Engineering",
+            "author": "Appelium Team",
+            "site_url": "https://developer.appelium.com/engineering/",
+            "feed_url": "https://developer.appelium.com/feed.xml",
+            "github_url": "https://github.com/Appelium",
+            "linkedin_url": "https://www.linkedin.com/company/appelium"
+          },
+          {
             "title": "Apparent Software dev blog",
             "author": "Apparent Software team",
             "site_url": "https://blog.apparentsoft.com/category/programming/",
