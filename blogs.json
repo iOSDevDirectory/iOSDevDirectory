@@ -5453,6 +5453,15 @@
             "x_url": "https://x.com/gomarketmetech"
           },
           {
+            "title": "HappyKeywords Guides",
+            "author": "Yury Brei",
+            "site_url": "https://happykeywords.com/guides",
+            "feed_url": "https://happykeywords.com/guides/feed.xml",
+            "bluesky_url": "https://bsky.app/profile/yurybrei.bsky.social",
+            "mastodon_url": "https://iosdev.space/@yurybrei",
+            "x_url": "https://x.com/YuryBreiNovaSt"
+          },
+          {
             "title": "Headloop Blog",
             "author": "Quentin Fontenay",
             "site_url": "https://headloop.app/blog",
