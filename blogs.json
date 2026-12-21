@@ -4578,6 +4578,17 @@
             "x_url": "https://x.com/twannl"
           },
           {
+            "title": "arideno",
+            "author": "Andrii Moisol",
+            "site_url": "https://arideno.com/",
+            "feed_url": "https://arideno.com/rss.xml",
+            "bluesky_url": "https://bsky.app/profile/arideno.com",
+            "mastodon_url": "https://mastodon.social/@arideno",
+            "x_url": "https://x.com/andriimoisol",
+            "github_url": "https://github.com/Arideno",
+            "linkedin_url": "https://www.linkedin.com/in/andriimoisol"
+          },
+          {
             "title": "Swiftology.io",
             "author": "Alex Ozun",
             "site_url": "https://swiftology.io/",
