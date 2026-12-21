@@ -5915,6 +5915,11 @@
             "feed_url": "https://withlinger.com/resources/feed.xml"
           },
           {
+            "title": "MacBaram Mac Guides",
+            "author": "MacBaram engineering team",
+            "site_url": "https://www.macbaram.com/guides/"
+          },
+          {
             "title": "macbox Guides",
             "author": "Abhishek Ray",
             "site_url": "https://macbox.ai/guides/",
