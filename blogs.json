@@ -5917,7 +5917,8 @@
           {
             "title": "MacBaram Mac Guides",
             "author": "MacBaram engineering team",
-            "site_url": "https://www.macbaram.com/guides/"
+            "site_url": "https://www.macbaram.com/guides/",
+            "feed_url": "https://www.macbaram.com/guides/developer.xml"
           },
           {
             "title": "macbox Guides",
