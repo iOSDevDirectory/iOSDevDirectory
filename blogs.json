@@ -561,6 +561,17 @@
             "x_url": "https://x.com/arekholko"
           },
           {
+            "title": "arideno",
+            "author": "Andrii Moisol",
+            "site_url": "https://arideno.com/",
+            "feed_url": "https://arideno.com/rss.xml",
+            "bluesky_url": "https://bsky.app/profile/arideno.com",
+            "mastodon_url": "https://mastodon.social/@arideno",
+            "x_url": "https://x.com/andriimoisol",
+            "github_url": "https://github.com/Arideno",
+            "linkedin_url": "https://www.linkedin.com/in/andriimoisol"
+          },
+          {
             "title": "Arjun Nayini’s Blog",
             "author": "Arjun Nayini",
             "site_url": "https://arjunnayini.com/",
@@ -4578,17 +4589,6 @@
             "x_url": "https://x.com/twannl"
           },
           {
-            "title": "arideno",
-            "author": "Andrii Moisol",
-            "site_url": "https://arideno.com/",
-            "feed_url": "https://arideno.com/rss.xml",
-            "bluesky_url": "https://bsky.app/profile/arideno.com",
-            "mastodon_url": "https://mastodon.social/@arideno",
-            "x_url": "https://x.com/andriimoisol",
-            "github_url": "https://github.com/Arideno",
-            "linkedin_url": "https://www.linkedin.com/in/andriimoisol"
-          },
-          {
             "title": "Swiftology.io",
             "author": "Alex Ozun",
             "site_url": "https://swiftology.io/",
@@ -5565,19 +5565,19 @@
             "feed_url": "https://code.allaboutapps.at/categories/ios/index.xml"
           },
           {
+            "title": "Apparent Software dev blog",
+            "author": "Apparent Software team",
+            "site_url": "https://blog.apparentsoft.com/category/programming/",
+            "feed_url": "https://blog.apparentsoft.com/category/programming/feed/",
+            "x_url": "https://x.com/apparentsoft"
+          },
+          {
             "title": "Appelium Engineering",
             "author": "Appelium Team",
             "site_url": "https://developer.appelium.com/engineering/",
             "feed_url": "https://developer.appelium.com/feed.xml",
             "github_url": "https://github.com/Appelium",
             "linkedin_url": "https://www.linkedin.com/company/appelium"
-          },
-          {
-            "title": "Apparent Software dev blog",
-            "author": "Apparent Software team",
-            "site_url": "https://blog.apparentsoft.com/category/programming/",
-            "feed_url": "https://blog.apparentsoft.com/category/programming/feed/",
-            "x_url": "https://x.com/apparentsoft"
           },
           {
             "title": "Appracatappra Blog",
