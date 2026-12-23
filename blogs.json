@@ -5417,6 +5417,13 @@
             "feed_url": "https://apptrack.ninja/blog/rss.xml"
           },
           {
+            "title": "ASOClimb Journal",
+            "author": "Abhinay Guptha",
+            "site_url": "https://asoclimb.com/blog",
+            "feed_url": "https://asoclimb.com/feed.xml",
+            "x_url": "https://x.com/asoclimb"
+          },
+          {
             "title": "ASOMaster Blog",
             "author": "Tarek Hosni",
             "site_url": "https://asomaster.app/blog/",
