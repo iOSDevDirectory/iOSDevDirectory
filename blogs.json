@@ -5904,6 +5904,12 @@
             "feed_url": "https://blog.hobbyistsoftware.com/category/coding/apple/feed/"
           },
           {
+            "title": "hook2push Blog",
+            "author": "Lemon Juice GmbH",
+            "site_url": "https://hook2push.com/blog",
+            "feed_url": "https://hook2push.com/blog/rss.xml"
+          },
+          {
             "title": "Igor Nemenonok on Medium",
             "author": "Igor Nemenonok",
             "site_url": "https://medium.com/@igornemenonok",
