@@ -5384,6 +5384,14 @@
             "feed_url": "https://oktaspot.com/appbooks/guides/rss.xml"
           },
           {
+            "title": "Appcanto Engineering",
+            "author": "Younkyum Jin",
+            "site_url": "https://appcanto.hashnode.dev",
+            "feed_url": "https://appcanto.hashnode.dev/rss.xml",
+            "github_url": "https://github.com/Younkyum",
+            "threads_url": "https://www.threads.net/@appcanto.app"
+          },
+          {
             "title": "AppDrift Blog",
             "author": "AppDrift",
             "site_url": "https://appdrift.co/blog",
