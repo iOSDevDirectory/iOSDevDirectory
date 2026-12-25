@@ -5524,6 +5524,12 @@
             "x_url": "https://x.com/thomasbcn"
           },
           {
+            "title": "Shotlingo Blog",
+            "author": "Shotlingo",
+            "site_url": "https://shotlingo.com/blog/",
+            "feed_url": "https://shotlingo.com/blog/rss.xml"
+          },
+          {
             "title": "Slide-Easy Blog",
             "author": "Sumant Tirkey",
             "site_url": "https://slideeasy.app/blog",
