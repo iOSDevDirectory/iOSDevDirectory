@@ -6305,6 +6305,13 @@
             "x_url": "https://x.com/tramlinehq"
           },
           {
+            "title": "UINSIDE Notes",
+            "author": "UINSIDE",
+            "site_url": "https://uinside.org/notes/",
+            "feed_url": "https://uinside.org/notes/feed.xml",
+            "linkedin_url": "https://www.linkedin.com/company/uinside/"
+          },
+          {
             "title": "Very Curious Engineer",
             "author": "Babs",
             "site_url": "https://verycuriousengineer.substack.com",
