@@ -689,6 +689,13 @@
             "x_url": "https://x.com/badrivm"
           },
           {
+            "title": "Bahadir Gezer's Blog",
+            "author": "Bahadir Gezer",
+            "site_url": "https://bgezer.com/writing/",
+            "feed_url": "https://bgezer.com/rss.xml",
+            "github_url": "https://github.com/bahadirgezer"
+          },
+          {
             "title": "Bartosz Ciechanowski’s Blog",
             "author": "Bartosz Ciechanowski",
             "site_url": "https://ciechanow.ski/",
