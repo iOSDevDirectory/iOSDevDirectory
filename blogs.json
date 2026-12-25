@@ -2006,6 +2006,13 @@
             "x_url": "https://x.com/_inside"
           },
           {
+            "title": "gvdb",
+            "author": "gvdb",
+            "site_url": "https://gvdb.dev/writing/",
+            "feed_url": "https://gvdb.dev/rss.xml",
+            "x_url": "https://x.com/catalyst13b"
+          },
+          {
             "title": "Göksel Köksal on Medium",
             "author": "Göksel Köksal",
             "site_url": "https://medium.com/@gokselkoksal",
