@@ -6371,6 +6371,16 @@
             "author": "Babs",
             "site_url": "https://verycuriousengineer.substack.com",
             "feed_url": "https://verycuriousengineer.substack.com/feed"
+          },
+          {
+            "title": "XenoBox on DEV",
+            "author": "XenoBox",
+            "site_url": "https://dev.to/xenoci",
+            "feed_url": "https://dev.to/feed/xenoci",
+            "bluesky_url": "https://bsky.app/profile/xenobox.bsky.social",
+            "threads_url": "https://www.threads.com/@xenobox.dev",
+            "x_url": "https://x.com/xenoci_dev",
+            "github_url": "https://github.com/xenobox-dev"
           }
         ]
       },
