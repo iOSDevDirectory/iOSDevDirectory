@@ -5439,6 +5439,12 @@
             "feed_url": "https://apptrack.ninja/blog/rss.xml"
           },
           {
+            "title": "Appy Blog",
+            "author": "Appy Team",
+            "site_url": "https://appy.to/blog",
+            "feed_url": "https://appy.to/feed.xml"
+          },
+          {
             "title": "ASOClimb Journal",
             "author": "Abhinay Guptha",
             "site_url": "https://asoclimb.com/blog",
