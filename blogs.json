@@ -6246,6 +6246,15 @@
             "x_url": "https://x.com/sketch"
           },
           {
+            "title": "SKR Blog",
+            "author": "Shailendra Kumar Ram",
+            "site_url": "https://shailendraram.com/blog",
+            "feed_url": "https://shailendraram.com/feed.xml",
+            "x_url": "https://x.com/iamshailendrar",
+            "github_url": "https://github.com/Shailendra231",
+            "linkedin_url": "https://www.linkedin.com/in/shailendra-ram-7099b6158/"
+          },
+          {
             "title": "Specita Blog",
             "author": "Specita",
             "site_url": "https://specita.com/blog",
