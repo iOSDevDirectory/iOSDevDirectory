@@ -3276,6 +3276,12 @@
             "x_url": "https://x.com/padraig"
           },
           {
+            "title": "Mohammed Elnaggar’s Blog",
+            "author": "Mohammed Elnaggar",
+            "site_url": "https://moelnaggar.com/writing",
+            "feed_url": "https://moelnaggar.com/rss-en.xml"
+          },
+          {
             "title": "Mohsen’s Blog",
             "author": "Mohsen Alijanpour",
             "site_url": "https://mohsen.dev",
