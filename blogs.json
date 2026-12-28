@@ -357,7 +357,8 @@
           {
             "title": "App Review Rescue rejection library",
             "author": "MC AI Studio LLC",
-            "site_url": "https://mpacarroll.github.io/app-review-rescue-site/library/"
+            "site_url": "https://mpacarroll.github.io/app-review-rescue-site/library/",
+            "feed_url": "https://mpacarroll.github.io/app-review-rescue-site/feed.xml"
           },
           {
             "title": "The Always Right Institute",
