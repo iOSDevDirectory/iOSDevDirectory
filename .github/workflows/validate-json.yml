@@ -17,3 +17,19 @@ jobs:
       - name: Validate JSON
         run: |
           bundle exec rake validate:json
+
+  validate-new-entries:
+    name: Validate new entries
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          # The PR checkout is a merge commit; HEAD^1 is the base branch tip.
+          fetch-depth: 2
+      - uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+      - name: Require site_url and feed_url on new entries
+        run: |
+          BASE_REF=HEAD^1 bundle exec rake validate:new_entries

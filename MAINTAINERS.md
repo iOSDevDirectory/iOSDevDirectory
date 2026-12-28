@@ -17,10 +17,11 @@ Always remember, we would prefer more blogs and sites over fewer, and so always 
 
 ## Automated Tasks
 
-Two automated processes run in the background:
+Automated processes run in the background:
 
 - **Sort checker**: Verifies that all entries are correctly sorted and raises a PR if anything is out of order.
 - **Redirect checker**: Checks all listed blogs for HTTP redirects and updates entries accordingly.
+- **New entry check** (on every PR): Fails if an entry added by the PR has no `site_url` or `feed_url`. Existing entries without a `feed_url` are not flagged. To run it locally, use `BASE_REF=origin/main bundle exec rake validate:new_entries`.
 
 These require no manual intervention unless something unusual comes up in the PRs they raise.
 
