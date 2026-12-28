@@ -35,50 +35,63 @@
                 "additionalProperties": false,
                 "properties": {
                   "title": {
-                    "type": "string"
+                    "type": "string",
+                    "minLength": 1
                   },
                   "author": {
-                    "type": "string"
+                    "type": "string",
+                    "minLength": 1
                   },
                   "site_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$"
                   },
                   "feed_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$",
+                    "description": "Optional for legacy entries, but required for new entries (enforced by `rake validate:new_entries` on pull requests)."
                   },
                   "bluesky_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$"
                   },
                   "github_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$"
                   },
                   "linkedin_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$"
                   },
                   "mastodon_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$"
                   },
                   "microblog_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$"
                   },
                   "threads_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$"
                   },
                   "x_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$"
                   },
                   "weibo_url": {
                     "type": "string",
-                    "format": "uri"
+                    "format": "uri",
+                    "pattern": "^https?://\\S+$"
                   }
                 }
               }

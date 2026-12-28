@@ -9,6 +9,20 @@ namespace :validate do
   task :json do
     JSON::Validator.validate!('schema_blogs.json', 'blogs.json')
   end
+
+  desc 'Ensure entries added since BASE_REF (default origin/main) have site_url and feed_url'
+  task :new_entries do
+    require_relative 'lib/new_entry_checker'
+
+    base_ref = ENV.fetch('BASE_REF', 'origin/main')
+    issues, total = NewEntryChecker.check('blogs.json', base_ref)
+
+    issues.each { |issue| puts NewEntryChecker.render_annotation(issue) }
+    abort "#{issues.size} problem(s) found (#{total} new entries checked)." unless issues.empty?
+
+    puts "Checked #{total} new entries compared to #{base_ref}: all have site_url and feed_url, " \
+         'and no existing entry lost a URL.'
+  end
 end
 
 namespace :healthcheck do
