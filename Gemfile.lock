@@ -66,6 +66,7 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
+  addressable (~> 2.8)
   faraday (~> 2.14)
   faraday-follow_redirects (~> 0.3)
   json (~> 2.19)
