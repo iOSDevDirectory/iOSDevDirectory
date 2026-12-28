@@ -115,6 +115,6 @@ module NewEntryChecker
   def render_annotation(issue)
     message = "#{issue.message} (#{issue.language} / #{issue.category} / #{issue.title})"
     escaped = message.gsub('%', '%25').gsub("\r", '%0D').gsub("\n", '%0A')
-    "::error file=blogs.json,title=Invalid new entry::#{escaped}"
+    "::error file=blogs.json,title=Invalid entry::#{escaped}"
   end
 end
