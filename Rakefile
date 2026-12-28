@@ -18,9 +18,10 @@ namespace :validate do
     issues, total = NewEntryChecker.check('blogs.json', base_ref)
 
     issues.each { |issue| puts NewEntryChecker.render_annotation(issue) }
-    abort "#{issues.size} problem(s) found across #{total} new entries." unless issues.empty?
+    abort "#{issues.size} problem(s) found (#{total} new entries checked)." unless issues.empty?
 
-    puts "Checked #{total} new entries compared to #{base_ref}: all have site_url and feed_url."
+    puts "Checked #{total} new entries compared to #{base_ref}: all have site_url and feed_url, " \
+         'and no existing entry lost a URL.'
   end
 end
 
