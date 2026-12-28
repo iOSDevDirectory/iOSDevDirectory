@@ -6402,6 +6402,13 @@
             "feed_url": "https://verycuriousengineer.substack.com/feed"
           },
           {
+            "title": "WorthDex Engineering Blog",
+            "author": "Daniel Lurie",
+            "site_url": "https://worthdex.com/blog/",
+            "feed_url": "https://worthdex.com/blog/feed.xml",
+            "x_url": "https://x.com/worthdex"
+          },
+          {
             "title": "XenoBox on DEV",
             "author": "XenoBox",
             "site_url": "https://dev.to/xenoci",
