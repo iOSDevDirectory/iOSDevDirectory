@@ -5969,6 +5969,13 @@
             "x_url": "https://x.com/nutrientdocs"
           },
           {
+            "title": "IPAFuse: iOS Code Signing Guides",
+            "author": "IPAFuse",
+            "site_url": "https://ipafuse.com/en/help",
+            "feed_url": "https://ipafuse.com/feed.xml",
+            "github_url": "https://github.com/IPAFuse"
+          },
+          {
             "title": "Kaleidoscope Blog",
             "author": "Kaleidoscope Team",
             "site_url": "https://kaleidoscope.app/blog",
