@@ -2123,6 +2123,14 @@
             "x_url": "https://x.com/iamhuypham85"
           },
           {
+            "title": "Huzaifa Saleem's Blog",
+            "author": "Huzaifa Saleem",
+            "site_url": "https://www.huzaifasaleem.com/blog",
+            "feed_url": "https://www.huzaifasaleem.com/feed.xml",
+            "github_url": "https://github.com/Huzaifa-Saleem",
+            "linkedin_url": "https://www.linkedin.com/in/huzaifa-saleem-bb804a186/"
+          },
+          {
             "title": "Hwee-Boon Yar’s Blog",
             "author": "Hwee-Boon Yar",
             "site_url": "https://hboon.com/",
