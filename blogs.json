@@ -5832,6 +5832,15 @@
             "x_url": "https://x.com/_delightfulapps"
           },
           {
+            "title": "Depot Blog",
+            "author": "Depot Team",
+            "site_url": "https://depot.dev/blog",
+            "feed_url": "https://depot.dev/rss.xml",
+            "x_url": "https://x.com/depotdev",
+            "github_url": "https://github.com/depot",
+            "linkedin_url": "https://www.linkedin.com/company/depot-technologies"
+          },
+          {
             "title": "DetailsPro Blog",
             "author": "Sahand Nayebaziz",
             "site_url": "https://detailspro.app/blog",
