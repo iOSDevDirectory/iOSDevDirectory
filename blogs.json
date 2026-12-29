@@ -355,18 +355,6 @@
             "linkedin_url": "https://www.linkedin.com/in/alpay-calalli-a72bb0248"
           },
           {
-            "title": "App Review Rescue rejection library",
-            "author": "MC AI Studio LLC",
-            "site_url": "https://mpacarroll.github.io/app-review-rescue-site/library/",
-            "feed_url": "https://mpacarroll.github.io/app-review-rescue-site/feed.xml"
-          },
-          {
-            "title": "Deallocated Objects",
-            "author": "Jake Marsh",
-            "site_url": "https://deallocatedobjects.com/",
-            "feed_url": "https://deallocatedobjects.com/feed"
-          },
-          {
             "title": "The Always Right Institute",
             "author": "Helge Heß",
             "site_url": "https://www.alwaysrightinstitute.com/",
@@ -511,6 +499,12 @@
             "site_url": "https://mentalfaculty.com/blog/",
             "feed_url": "https://mentalfaculty.com/blog/",
             "x_url": "https://x.com/drewmccormack"
+          },
+          {
+            "title": "App Review Rescue rejection library",
+            "author": "MC AI Studio LLC",
+            "site_url": "https://mpacarroll.github.io/app-review-rescue-site/library/",
+            "feed_url": "https://mpacarroll.github.io/app-review-rescue-site/feed.xml"
           },
           {
             "title": "Appetite UI blog",
@@ -1490,6 +1484,12 @@
             "site_url": "https://belkadan.com/blog/",
             "feed_url": "https://belkadan.com/blog/atom",
             "x_url": "https://x.com/UINT_MIN"
+          },
+          {
+            "title": "Deallocated Objects",
+            "author": "Jake Marsh",
+            "site_url": "https://deallocatedobjects.com/",
+            "feed_url": "https://deallocatedobjects.com/feed"
           },
           {
             "title": "Dean’s blog",
