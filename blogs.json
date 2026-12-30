@@ -3380,6 +3380,15 @@
             "x_url": "https://x.com/niazoff"
           },
           {
+            "title": "NatashaTheRobot",
+            "author": "NatashaTheRobot",
+            "site_url": "https://www.natashatherobot.com/",
+            "feed_url": "https://www.natashatherobot.com/feed",
+            "x_url": "https://x.com/natashatherobot",
+            "github_url": "https://github.com/NatashaTheRobot",
+            "linkedin_url": "https://www.linkedin.com/in/natashatherobot/"
+          },
+          {
             "title": "Nate Chan's Blog",
             "author": "Nate Chan",
             "site_url": "https://medium.com/@nathanwchan",
