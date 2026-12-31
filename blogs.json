@@ -1810,6 +1810,14 @@
             "x_url": "https://x.com/fedejordan90"
           },
           {
+            "title": "Federico Natali’s Blog",
+            "author": "Federico Natali",
+            "site_url": "https://federiconatali.com/writing",
+            "feed_url": "https://federiconatali.com/feed.xml",
+            "github_url": "https://github.com/NatFederico",
+            "linkedin_url": "https://www.linkedin.com/in/federiconatali"
+          },
+          {
             "title": "Feedback Loop",
             "author": "Vicente Garcia",
             "site_url": "https://vicegax.substack.com",
