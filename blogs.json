@@ -5571,6 +5571,12 @@
             "x_url": "https://x.com/jcieplinski"
           },
           {
+            "title": "Kelroam App Store guides",
+            "author": "Josh Waller",
+            "site_url": "https://kelroam.com/guides/",
+            "feed_url": "https://kelroam.com/guides/feed.xml"
+          },
+          {
             "title": "Lesstep: Japanese on the App Store",
             "author": "Lesstep",
             "site_url": "https://lesstep.com/japanese-app-store-articles/",
